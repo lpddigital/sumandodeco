@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumando Deco | Herrería artesanal</title>
+  <meta
+    name="description"
+    content="Sumando Deco. Herrería familiar con más de 30 años de trayectoria. Lámparas artesanales de hierro y kraft con diseños únicos."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20una%20l%C3%A1mpara."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Escribinos por WhatsApp"
+  >
+    WhatsApp
+  </a>
+
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-name">sumando deco</span>
+        <span class="brand-tag">Más de 30 años forjando sueños</span>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        ☰
+      </button>
+
+      <nav class="menu" id="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-kicker">Herrería familiar</p>
+        <h1>Lámparas artesanales con identidad propia</h1>
+        <p class="hero-text">
+          Diseños en hierro y kraft, hechos con oficio, detalle y una herencia
+          de trabajo que pasa de generación en generación.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#catalogo">Ver catálogo</a>
+          <a
+            class="btn btn-secondary"
+            href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20m%C3%A1s%20informaci%C3%B3n."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Consultar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="nosotros">
+      <div class="container about-grid">
+        <div>
+          <p class="section-label">Sobre nosotros</p>
+          <h2>Tradición, diseño y trabajo artesanal</h2>
+        </div>
+
+        <div class="about-text">
+          <p>
+            Sumando Deco es una herrería familiar con más de 30 años de
+            trayectoria. Un legado que pasó de padres a hijos y que hoy sigue
+            creciendo en su segunda generación.
+          </p>
+          <p>
+            Creamos lámparas artesanales con diseños personalizados, combinando
+            hierro, kraft y terminaciones únicas para lograr piezas cálidas,
+            decorativas y funcionales.
+          </p>
+          <p>
+            Cada modelo busca aportar presencia, estilo y personalidad a cada
+            ambiente.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog section" id="catalogo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Catálogo</p>
+            <h2>Nuestros modelos</h2>
+          </div>
+
+          <div class="filters">
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="kraft">Kraft</button>
+            <button class="filter-btn" data-filter="negro">Negro</button>
+          </div>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card" data-category="kraft">
+            <div class="product-image">
+              <img src="img/capelina-chica.jpg" alt="Capelina chica" />
+            </div>
+            <div class="product-info">
+              <h3>Capelina chica</h3>
+              <p class="product-description">
+                Lámpara colgante con estructura de hierro encordada con hilo de
+                papel kraft. Lista para instalar.
+              </p>
+              <p class="product-detail"><strong>Medidas:</strong> 50 x 25 cm</p>
+              <p class="product-price">ARS 57.500</p>
+              <a
+                class="btn-card"
+                href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20la%20Capelina%20chica."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultar
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="negro">
+            <div class="product-image">
+              <img src="img/capelina-negra.jpg" alt="Capelina negra" />
+            </div>
+            <div class="product-info">
+              <h3>Capelina negra</h3>
+              <p class="product-description">
+                Lámpara colgante con estructura de hierro encordada con hilo
+                polipropileno negro. Lista para instalar.
+              </p>
+              <p class="product-detail"><strong>Medidas:</strong> 50 x 25 cm</p>
+              <p class="product-price">ARS 63.250</p>
+              <a
+                class="btn-card"
+                href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20la%20Capelina%20negra."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultar
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="kraft">
+            <div class="product-image">
+              <img src="img/isla.jpg" alt="Isla" />
+            </div>
+            <div class="product-info">
+              <h3>Isla</h3>
+              <p class="product-description">
+                Lámpara colgante con estructura de hierro encordada con hilo de
+                papel kraft. Lista para instalar.
+              </p>
+              <p class="product-price">ARS 74.750</p>
+              <a
+                class="btn-card"
+                href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20la%20l%C3%A1mpara%20Isla."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultar
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="kraft">
+            <div class="product-image">
+              <img src="img/pelota-grande.jpg" alt="Pelota grande" />
+            </div>
+            <div class="product-info">
+              <h3>Pelota grande</h3>
+              <p class="product-description">
+                Lámpara colgante con estructura de hierro encordada con hilo de
+                papel kraft. Lista para instalar.
+              </p>
+              <p class="product-price">ARS 34.500</p>
+              <a
+                class="btn-card"
+                href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20la%20Pelota%20grande."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultar
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="kraft">
+            <div class="product-image">
+              <img src="img/flor-chica.jpg" alt="Flor chica" />
+            </div>
+            <div class="product-info">
+              <h3>Flor chica</h3>
+              <p class="product-description">
+                Lámpara colgante con estructura de hierro encordada con hilo de
+                papel kraft. Lista para instalar.
+              </p>
+              <p class="product-price">ARS 40.250</p>
+              <a
+                class="btn-card"
+                href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20la%20Flor%20chica."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultar
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="negro">
+            <div class="product-image">
+              <img src="img/cono-negro.jpg" alt="Cono negro" />
+            </div>
+            <div class="product-info">
+              <h3>Cono negro</h3>
+              <p class="product-description">
+                Lámpara colgante con estructura de hierro encordada con hilo
+                polipropileno negro. Lista para instalar.
+              </p>
+              <p class="product-price">ARS 31.050</p>
+              <a
+                class="btn-card"
+                href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20el%20Cono%20negro."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultar
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="negro">
+            <div class="product-image">
+              <img
+                src="img/capelina-negra-grande.jpg"
+                alt="Capelina negra grande"
+              />
+            </div>
+            <div class="product-info">
+              <h3>Capelina negra grande</h3>
+              <p class="product-description">
+                Lámpara colgante con estructura de hierro encordada con hilo
+                polipropileno negro. Lista para instalar.
+              </p>
+              <p class="product-detail"><strong>Medidas:</strong> 50 x 25 cm</p>
+              <p class="product-price">ARS 74.750</p>
+              <a
+                class="btn-card"
+                href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20la%20Capelina%20negra%20grande."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultar
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="kraft">
+            <div class="product-image">
+              <img src="img/capelina-grande.jpg" alt="Capelina grande" />
+            </div>
+            <div class="product-info">
+              <h3>Capelina grande</h3>
+              <p class="product-description">
+                Lámpara colgante con estructura de hierro encordada con hilo de
+                papel kraft. Lista para instalar.
+              </p>
+              <p class="product-detail"><strong>Medidas:</strong> 70 x 25 cm</p>
+              <p class="product-price">ARS 69.000</p>
+              <a
+                class="btn-card"
+                href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20la%20Capelina%20grande."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultar
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="kraft">
+            <div class="product-image">
+              <img src="img/mandarina.jpg" alt="Mandarina" />
+            </div>
+            <div class="product-info">
+              <h3>Mandarina</h3>
+              <p class="product-description">
+                Lámpara colgante con estructura de hierro encordada con hilo de
+                papel kraft. Lista para instalar.
+              </p>
+              <p class="product-detail"><strong>Medidas:</strong> 60 x 40 cm</p>
+              <p class="product-price">ARS 109.250</p>
+              <a
+                class="btn-card"
+                href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20la%20Mandarina."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultar
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="kraft">
+            <div class="product-image">
+              <img src="img/cono.jpg" alt="Cono" />
+            </div>
+            <div class="product-info">
+              <h3>Cono</h3>
+              <p class="product-description">
+                Lámpara colgante con estructura de hierro encordada con hilo de
+                papel kraft. Lista para instalar.
+              </p>
+              <p class="product-price">ARS 28.750</p>
+              <a
+                class="btn-card"
+                href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20consultar%20por%20el%20Cono."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultar
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-box">
+          <p class="section-label">Contacto</p>
+          <h2>Hablemos de tu próximo ambiente</h2>
+          <p>
+            Podés consultar por catálogo completo, disponibilidad, retiro en
+            taller o envío a domicilio.
+          </p>
+
+          <ul class="contact-list">
+            <li><strong>WhatsApp:</strong> +54 9 11 2285-9670</li>
+            <li><strong>Instagram:</strong> @sumandodeco</li>
+            <li><strong>Email:</strong> belbarreiro25@gmail.com</li>
+            <li>
+              <strong>Ubicación:</strong> Calle Perna 3258, Benavídez, Buenos
+              Aires
+            </li>
+          </ul>
+
+          <div class="contact-buttons">
+            <a
+              class="btn btn-primary"
+              href="https://wa.me/5491122859670?text=Hola%20Sumando%20Deco,%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20l%C3%A1mparas."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Escribir por WhatsApp
+            </a>
+            <a
+              class="btn btn-secondary"
+              href="https://www.instagram.com/sumandodeco/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver Instagram
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="return sendMail(event)">
+          <h3>Dejanos tu consulta</h3>
+
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="mensaje">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="5"
+            placeholder="Quiero consultar por un modelo..."
+            required
+          ></textarea>
+
+          <button type="submit" class="btn btn-primary full">
+            Enviar consulta
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 sumando deco · Herrería artesanal</p>
+      <p>Diseño artesanal en hierro y kraft</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
